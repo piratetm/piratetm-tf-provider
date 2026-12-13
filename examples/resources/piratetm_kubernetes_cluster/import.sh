@@ -1,0 +1,1 @@
+terraform import piratetm_kubernetes_cluster.prod kc-5f0c2b7a9e1d4c3b8a6f2e10

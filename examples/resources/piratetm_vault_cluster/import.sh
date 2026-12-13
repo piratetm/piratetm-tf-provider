@@ -1,0 +1,1 @@
+terraform import piratetm_vault_cluster.secrets vault-9a8b7c6d5e4f3a2b1c0d9e8f

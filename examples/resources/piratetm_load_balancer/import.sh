@@ -1,0 +1,1 @@
+terraform import piratetm_load_balancer.edge pool-5f1c9a2b7d3e4f60a1b2c3d4

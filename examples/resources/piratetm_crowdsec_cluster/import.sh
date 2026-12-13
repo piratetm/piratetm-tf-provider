@@ -1,0 +1,1 @@
+terraform import piratetm_crowdsec_cluster.guard csc-0f1e2d3c4b5a69788796a5b4

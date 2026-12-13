@@ -1,1 +1,23 @@
 .env
+# Build output
+/terraform-provider-piratetm
+/dist/
+*.exe
+# Terraform files of local experiments
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+*.tfvars
+!*.tfvars.example
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store

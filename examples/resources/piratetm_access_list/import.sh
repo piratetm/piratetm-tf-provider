@@ -1,0 +1,1 @@
+terraform import piratetm_access_list.office wl-8f3a1c0d2e4b6a79
